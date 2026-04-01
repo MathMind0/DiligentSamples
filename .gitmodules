@@ -1,6 +1,8 @@
 [submodule "ThirdParty/glfw"]
 	path = ThirdParty/glfw
-	url = https://github.com/DiligentGraphics/glfw.git
+	url = https://github.com/MathMind0/glfw.git
+	branch = master
 [submodule "ThirdParty/Nuklear"]
 	path = ThirdParty/Nuklear
-	url = https://github.com/DiligentGraphics/NuklearUI
+	url = https://github.com/MathMind0/Nuklear
+	branch = master
